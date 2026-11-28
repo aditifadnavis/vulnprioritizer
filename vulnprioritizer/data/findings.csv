@@ -1,0 +1,175 @@
+finding_id,asset_id,cve_id,title,cvss_v3,in_cisa_kev,public_exploit,first_detected,patched_date
+F0001,A001,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-08-02,2026-08-17
+F0002,A001,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-11-09,
+F0003,A001,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-07-07,2026-07-22
+F0004,A001,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-11-24,
+F0005,A001,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-11-10,
+F0006,A002,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-09-15,
+F0007,A002,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-10-02,
+F0008,A002,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-07-02,
+F0009,A003,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-11-01,
+F0010,A003,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-08-27,
+F0011,A003,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-07-29,
+F0012,A003,CVE-2017-0144,Microsoft SMBv1 remote code execution (EternalBlue),8.1,1,1,2026-11-12,
+F0013,A004,CVE-2017-0144,Microsoft SMBv1 remote code execution (EternalBlue),8.1,1,1,2026-10-29,2026-11-11
+F0014,A004,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-07-11,
+F0015,A004,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-08-09,2026-09-08
+F0016,A005,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-07-10,
+F0017,A005,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-11-02,
+F0018,A005,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-09-26,2026-10-28
+F0019,A005,CVE-2021-44228,Apache Log4j2 remote code execution (Log4Shell),10.0,1,1,2026-07-25,2026-08-20
+F0020,A006,CVE-2019-0708,Remote Desktop Services RCE (BlueKeep),9.8,1,1,2026-08-18,2026-10-08
+F0021,A006,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-08-01,2026-09-15
+F0022,A006,CVE-2021-44228,Apache Log4j2 remote code execution (Log4Shell),10.0,1,1,2026-07-06,
+F0023,A007,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-07-10,2026-07-31
+F0024,A007,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-11-11,
+F0025,A007,CVE-2017-5638,Apache Struts 2 RCE,10.0,1,1,2026-07-20,
+F0026,A007,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-07-13,2026-08-15
+F0027,A007,CVE-2021-44228,Apache Log4j2 remote code execution (Log4Shell),10.0,1,1,2026-11-05,
+F0028,A007,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-11-08,
+F0029,A008,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-11-15,
+F0030,A008,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-08-10,
+F0031,A008,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-07-04,
+F0032,A008,CVE-2017-5638,Apache Struts 2 RCE,10.0,1,1,2026-09-20,2026-11-05
+F0033,A009,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-09-10,
+F0034,A009,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-11-07,
+F0035,A009,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-07-04,
+F0036,A009,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-11-07,
+F0037,A009,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-07-19,2026-09-17
+F0038,A010,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-08-05,
+F0039,A010,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-09-09,
+F0040,A010,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-07-13,2026-09-04
+F0041,A010,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-07-07,2026-08-19
+F0042,A010,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-10-30,
+F0043,A011,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-07-07,2026-07-26
+F0044,A011,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-10-03,
+F0045,A011,SIM-1007,Simulated low-severity finding,4.3,0,0,2026-10-04,
+F0046,A011,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-09-19,
+F0047,A012,CVE-2017-0144,Microsoft SMBv1 remote code execution (EternalBlue),8.1,1,1,2026-11-14,
+F0048,A012,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-10-23,
+F0049,A012,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-09-19,2026-10-18
+F0050,A012,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-07-07,
+F0051,A012,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-07-05,2026-07-10
+F0052,A013,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-07-07,2026-07-16
+F0053,A013,CVE-2017-0144,Microsoft SMBv1 remote code execution (EternalBlue),8.1,1,1,2026-11-15,
+F0054,A013,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-11-15,
+F0055,A013,CVE-2017-5638,Apache Struts 2 RCE,10.0,1,1,2026-10-03,
+F0056,A014,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-09-26,
+F0057,A014,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-10-11,
+F0058,A014,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-11-19,
+F0059,A015,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-10-29,
+F0060,A015,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-11-16,
+F0061,A015,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-09-30,2026-11-28
+F0062,A015,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-07-31,2026-09-22
+F0063,A015,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-09-28,2026-11-10
+F0064,A016,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-11-08,
+F0065,A016,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-09-15,
+F0066,A016,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-07-18,
+F0067,A016,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-07-11,2026-07-13
+F0068,A017,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-11-16,
+F0069,A017,CVE-2019-0708,Remote Desktop Services RCE (BlueKeep),9.8,1,1,2026-08-29,
+F0070,A017,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-09-06,
+F0071,A018,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-11-14,
+F0072,A018,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-11-25,
+F0073,A018,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-07-11,
+F0074,A019,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-09-02,
+F0075,A019,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-10-25,
+F0076,A019,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-09-10,
+F0077,A019,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-08-13,2026-09-27
+F0078,A020,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-08-20,
+F0079,A020,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-10-12,
+F0080,A020,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-09-09,
+F0081,A020,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-11-25,
+F0082,A020,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-08-07,
+F0083,A021,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-07-18,
+F0084,A021,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-10-13,
+F0085,A021,SIM-1007,Simulated low-severity finding,4.3,0,0,2026-09-14,
+F0086,A021,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-09-01,2026-10-20
+F0087,A021,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-09-26,
+F0088,A022,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-09-24,
+F0089,A022,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-11-07,
+F0090,A022,CVE-2021-44228,Apache Log4j2 remote code execution (Log4Shell),10.0,1,1,2026-07-01,2026-08-15
+F0091,A022,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-08-19,
+F0092,A023,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-08-09,2026-09-30
+F0093,A023,CVE-2021-44228,Apache Log4j2 remote code execution (Log4Shell),10.0,1,1,2026-07-16,
+F0094,A023,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-07-06,2026-08-30
+F0095,A023,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-10-25,
+F0096,A024,SIM-1007,Simulated low-severity finding,4.3,0,0,2026-07-19,
+F0097,A024,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-07-08,
+F0098,A024,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-10-16,
+F0099,A024,CVE-2017-5638,Apache Struts 2 RCE,10.0,1,1,2026-07-27,
+F0100,A024,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-09-23,
+F0101,A024,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-09-16,
+F0102,A025,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-09-26,2026-10-17
+F0103,A025,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-07-10,2026-07-20
+F0104,A025,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-09-27,
+F0105,A025,CVE-2017-0144,Microsoft SMBv1 remote code execution (EternalBlue),8.1,1,1,2026-10-17,
+F0106,A025,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-11-09,
+F0107,A025,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-09-02,
+F0108,A026,CVE-2017-0144,Microsoft SMBv1 remote code execution (EternalBlue),8.1,1,1,2026-11-20,
+F0109,A026,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-07-01,
+F0110,A026,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-11-24,
+F0111,A026,SIM-1007,Simulated low-severity finding,4.3,0,0,2026-09-10,
+F0112,A026,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-08-10,
+F0113,A026,CVE-2017-5638,Apache Struts 2 RCE,10.0,1,1,2026-07-09,
+F0114,A027,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-07-24,2026-08-15
+F0115,A027,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-08-14,
+F0116,A027,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-07-29,
+F0117,A027,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-07-12,2026-08-07
+F0118,A028,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-07-30,2026-08-16
+F0119,A028,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-08-20,2026-09-19
+F0120,A028,CVE-2021-34527,Windows Print Spooler RCE (PrintNightmare),8.8,1,1,2026-09-03,2026-10-30
+F0121,A029,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-11-21,
+F0122,A029,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-11-12,
+F0123,A029,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-08-28,2026-09-02
+F0124,A029,SIM-1007,Simulated low-severity finding,4.3,0,0,2026-11-15,
+F0125,A029,CVE-2017-0144,Microsoft SMBv1 remote code execution (EternalBlue),8.1,1,1,2026-09-23,2026-09-25
+F0126,A029,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-10-17,2026-11-17
+F0127,A030,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-08-23,2026-10-01
+F0128,A030,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-10-27,
+F0129,A030,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-10-15,
+F0130,A031,CVE-2021-44228,Apache Log4j2 remote code execution (Log4Shell),10.0,1,1,2026-08-16,
+F0131,A031,CVE-2017-5638,Apache Struts 2 RCE,10.0,1,1,2026-10-06,2026-11-20
+F0132,A031,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-09-24,2026-11-13
+F0133,A032,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-08-23,2026-10-04
+F0134,A032,CVE-2017-0144,Microsoft SMBv1 remote code execution (EternalBlue),8.1,1,1,2026-08-30,2026-09-26
+F0135,A032,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-07-23,2026-08-16
+F0136,A032,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-07-31,
+F0137,A032,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-08-06,2026-09-09
+F0138,A033,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-09-18,2026-10-04
+F0139,A033,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-11-03,
+F0140,A033,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-09-24,
+F0141,A033,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-07-03,
+F0142,A033,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-08-20,2026-09-21
+F0143,A034,CVE-2019-0708,Remote Desktop Services RCE (BlueKeep),9.8,1,1,2026-09-20,2026-11-16
+F0144,A034,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-09-16,
+F0145,A034,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-07-16,
+F0146,A034,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-11-04,
+F0147,A034,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-07-23,
+F0148,A035,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-11-21,
+F0149,A035,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-08-14,
+F0150,A035,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-09-08,
+F0151,A035,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-08-23,
+F0152,A036,SIM-1004,Simulated high-severity finding,7.5,0,0,2026-09-17,2026-10-02
+F0153,A036,SIM-1001,"Simulated critical-score finding, no known exploitation",9.1,0,0,2026-10-26,
+F0154,A036,SIM-1002,"Simulated critical-score finding, no known exploitation",9.0,0,0,2026-09-06,2026-10-11
+F0155,A036,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-10-09,2026-11-26
+F0156,A036,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-07-25,2026-09-01
+F0157,A037,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-10-11,2026-11-26
+F0158,A037,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-07-12,2026-07-15
+F0159,A037,CVE-2017-5638,Apache Struts 2 RCE,10.0,1,1,2026-11-12,
+F0160,A037,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-10-24,
+F0161,A037,CVE-2019-0708,Remote Desktop Services RCE (BlueKeep),9.8,1,1,2026-07-23,2026-07-24
+F0162,A038,SIM-1006,Simulated medium-severity finding,5.3,0,0,2026-11-12,
+F0163,A038,SIM-1008,Simulated low-severity finding,3.7,0,0,2026-07-26,2026-07-31
+F0164,A038,SIM-1005,Simulated medium-severity finding,6.5,0,0,2026-08-15,
+F0165,A038,CVE-2019-0708,Remote Desktop Services RCE (BlueKeep),9.8,1,1,2026-07-01,
+F0166,A038,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-11-12,
+F0167,A039,CVE-2014-0160,OpenSSL Heartbleed information disclosure,7.5,1,1,2026-08-11,
+F0168,A039,CVE-2020-1472,Netlogon privilege escalation (Zerologon),10.0,1,1,2026-09-29,
+F0169,A039,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-08-20,
+F0170,A039,CVE-2021-26855,Microsoft Exchange SSRF (ProxyLogon),9.8,1,1,2026-08-04,2026-09-11
+F0171,A039,SIM-1003,"Simulated high-severity finding, PoC available",8.8,0,1,2026-08-08,2026-09-17
+F0172,A040,CVE-2014-6271,GNU Bash remote code execution (Shellshock),9.8,1,1,2026-09-19,
+F0173,A040,CVE-2022-22965,Spring Framework RCE (Spring4Shell),9.8,1,1,2026-10-16,2026-11-21
+F0174,A040,SIM-1007,Simulated low-severity finding,4.3,0,0,2026-11-06,
