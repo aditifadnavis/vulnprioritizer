@@ -1,0 +1,41 @@
+asset_id,hostname,asset_type,criticality_1_5,internet_facing,owner_team,last_scanned
+A001,database-01,Database Server,5,0,AppDev,2026-11-27
+A002,workstation-02,Workstation,2,0,Security Ops,2026-11-25
+A003,database-03,Database Server,5,1,Infra,2026-10-24
+A004,workstation-04,Workstation,2,0,Infra,2026-11-23
+A005,workstation-05,Workstation,2,0,Security Ops,2026-10-24
+A006,network-06,Network Device,4,1,AppDev,2026-11-27
+A007,file-07,File Server,3,0,AppDev,2026-11-14
+A008,app-08,App Server,3,1,Infra,2026-11-26
+A009,app-09,App Server,3,0,Infra,2026-11-14
+A010,dev/test-10,Dev/Test Server,1,0,HR IT,2026-11-26
+A011,database-11,Database Server,5,0,Security Ops,2026-11-21
+A012,app-12,App Server,3,0,Infra,2026-11-23
+A013,workstation-13,Workstation,2,0,AppDev,2026-11-21
+A014,database-14,Database Server,5,0,Finance IT,2026-10-24
+A015,domain-15,Domain Controller,5,0,Finance IT,2026-11-14
+A016,database-16,Database Server,5,0,AppDev,2026-11-25
+A017,domain-17,Domain Controller,5,0,Security Ops,2026-09-29
+A018,workstation-18,Workstation,2,0,Infra,2026-11-14
+A019,workstation-19,Workstation,2,0,HR IT,2026-11-27
+A020,network-20,Network Device,4,1,AppDev,2026-11-26
+A021,app-21,App Server,3,0,HR IT,2026-11-23
+A022,dev/test-22,Dev/Test Server,1,0,AppDev,2026-11-25
+A023,network-23,Network Device,4,1,Security Ops,2026-10-24
+A024,file-24,File Server,3,0,AppDev,2026-11-14
+A025,dev/test-25,Dev/Test Server,1,0,Infra,2026-11-26
+A026,domain-26,Domain Controller,5,0,HR IT,2026-11-25
+A027,database-27,Database Server,5,0,HR IT,2026-10-24
+A028,network-28,Network Device,4,1,Infra,2026-11-27
+A029,network-29,Network Device,4,1,Infra,2026-11-14
+A030,network-30,Network Device,4,1,AppDev,2026-10-24
+A031,dev/test-31,Dev/Test Server,1,0,Finance IT,2026-11-27
+A032,domain-32,Domain Controller,5,0,Finance IT,2026-11-26
+A033,workstation-33,Workstation,2,0,AppDev,2026-11-25
+A034,web-34,Web Server,4,1,HR IT,2026-11-14
+A035,web-35,Web Server,4,1,Finance IT,2026-11-26
+A036,network-36,Network Device,4,1,Infra,2026-11-23
+A037,workstation-37,Workstation,2,1,HR IT,2026-11-26
+A038,database-38,Database Server,5,0,HR IT,2026-11-25
+A039,domain-39,Domain Controller,5,0,Security Ops,2026-11-21
+A040,file-40,File Server,3,0,AppDev,2026-11-23
